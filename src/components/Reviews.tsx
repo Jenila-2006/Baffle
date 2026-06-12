@@ -27,7 +27,7 @@ export default function Reviews({ reviews, onAddReview }: ReviewsProps) {
       text,
       date: new Date().toISOString().split('T')[0],
       tag: tag || 'Gourmet Critic',
-      avatar: `https://images.unsplash.com/photo-${Math.floor(1500000000000 + Math.random() * 100000000000)}?q=80&w=150&auto=format&fit=crop`
+      avatar: `https://api.dicebear.com/7.x/fun-emoji/svg?seed=${encodeURIComponent(name)}`
     };
 
     onAddReview(newReview);

@@ -23,7 +23,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 8.50,
     category: 'waffle',
     rating: 4.9,
-    image: 'https://images.unsplash.com/photo-1562376502-6f769499c886?q=80&w=600&auto=format&fit=crop'
+    image: 'https://picsum.photos/id/1062/600/400'
   },
   {
     id: 'w2',
@@ -32,7 +32,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 9.00,
     category: 'waffle',
     rating: 4.8,
-    image: 'https://images.unsplash.com/photo-1590301157890-4810ed352733?q=80&w=600&auto=format&fit=crop'
+    image: 'https://picsum.photos/id/1080/600/400'
   },
   {
     id: 'w3',
@@ -50,7 +50,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 8.25,
     category: 'waffle',
     rating: 4.9,
-    image: 'https://images.unsplash.com/photo-1546964124-0cce460f38ef?q=80&w=600&auto=format&fit=crop'
+    image: 'https://picsum.photos/id/921/600/400'
   },
   // Signature Brownies
   {
@@ -60,7 +60,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 5.50,
     category: 'brownie',
     rating: 4.8,
-    image: 'https://images.unsplash.com/photo-1564355808539-22fda35bed7e?q=80&w=600&auto=format&fit=crop'
+    image: 'https://picsum.photos/id/431/600/400'
   },
   {
     id: 'b2',
@@ -78,7 +78,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 6.50,
     category: 'brownie',
     rating: 4.7,
-    image: 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=600&auto=format&fit=crop'
+    image: 'https://picsum.photos/id/312/600/400'
   },
   {
     id: 'b4',
@@ -87,7 +87,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 12.00,
     category: 'brownie',
     rating: 5.0,
-    image: 'https://images.unsplash.com/photo-1515037893149-de7f840978e2?q=80&w=600&auto=format&fit=crop'
+    image: 'https://picsum.photos/id/514/600/400'
   }
 ];
 
@@ -103,35 +103,35 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     id: 'p2',
     title: 'Dark Crimson Red Velvet Brownies',
     category: 'brownie',
-    image: 'https://images.unsplash.com/photo-1515002246390-7bf7e8f87b54?q=80&w=600&auto=format&fit=crop',
+    image: 'https://picsum.photos/id/321/600/400',
     description: 'Crafted with premium red velvet sponge and filled with delicate sweet cream cheese swirls.'
   },
   {
     id: 'p3',
     title: 'Double Trouble Berry Waffle Box',
     category: 'waffle',
-    image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=600&auto=format&fit=crop',
+    image: 'https://picsum.photos/id/493/600/400',
     description: 'Home delivery box with customized vanilla waffles, fresh blueberries, strawberries, and creamy wild honey glaze.'
   },
   {
     id: 'p4',
     title: 'Holiday Custom Brownie Plate',
     category: 'celebration',
-    image: 'https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=600&auto=format&fit=crop',
+    image: 'https://picsum.photos/id/514/600/400',
     description: 'Holiday customized brownie batch adorned with handmade fondant reindeer, edible forest dust, and message carvings.'
   },
   {
     id: 'p5',
     title: 'Hazelnut Glaze Waffle with Gelato',
     category: 'waffle',
-    image: 'https://images.unsplash.com/photo-1511911063855-2bf39afa5b2e?q=80&w=600&auto=format&fit=crop',
+    image: 'https://picsum.photos/id/903/600/400',
     description: 'Delivered in record time for a backyard weekend gathering: hazelnut-creme base with organic vanilla bean gelato.'
   },
   {
     id: 'p6',
     title: 'Peanut Butter Lava Waffle Fudge',
     category: 'brownie',
-    image: 'https://images.unsplash.com/photo-1508737804141-4c3b688e2546?q=80&w=600&auto=format&fit=crop',
+    image: 'https://picsum.photos/id/1062/600/400',
     description: 'Melting warm peanut butter core sandwiched inside high-percentage dark chocolate brownie quarters.'
   }
 ];
@@ -143,7 +143,7 @@ export const INITIAL_REVIEWS: ReviewItem[] = [
     rating: 5,
     text: 'The best customized waffle experience in the city! I chose a Red Velvet base with white chocolate and raspberries. It arrived incredibly fresh and visually stunning!',
     date: '2026-05-12',
-    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150',
+    avatar: 'https://picsum.photos/id/64/150/150',
     tag: 'Custom Waffle Lover'
   },
   {
@@ -152,7 +152,7 @@ export const INITIAL_REVIEWS: ReviewItem[] = [
     rating: 5,
     text: 'Absolutely blown away by the customized birthday brownie blocks. We had a customized message embedded, and the fudge texture was perfect—neither dry nor too sweet. A true masterpiece!',
     date: '2026-05-28',
-    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150',
+    avatar: 'https://picsum.photos/id/91/150/150',
     tag: 'Celebration Organizer'
   },
   {
@@ -161,7 +161,7 @@ export const INITIAL_REVIEWS: ReviewItem[] = [
     rating: 4.8,
     text: 'I love how intuitive the online dessert customizer is! Stacking chocolate chips, caramel sauce, and writing notes was so easy. Fast home delivery and exceptional hygiene.',
     date: '2026-06-03',
-    avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=150',
+    avatar: 'https://picsum.photos/id/342/150/150',
     tag: 'Satisfied Foodie'
   }
 ];

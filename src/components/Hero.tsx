@@ -141,7 +141,7 @@ export default function Hero({ onScrollToSection }: HeroProps) {
             {/* Main Gourmet Food Visual Image (Stacked waffles & brownies generated asset) */}
             <div className="w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-cream-100 relative group cursor-pointer transition-transform duration-500 hover:scale-[1.02]">
               <img
-                src={GENERATED_IMAGES.hero || "https://images.unsplash.com/photo-1546964124-0cce460f38ef?q=80&w=800"}
+                src={GENERATED_IMAGES.hero || "https://picsum.photos/id/1080/800/800"}
                 alt="BAFFLE gourmet custom stacked dessert waffle & fudge brownie"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"

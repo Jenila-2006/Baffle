@@ -39,7 +39,7 @@ export default function Services({ onScrollToSection }: ServicesProps) {
       id: 's4',
       title: 'Home Delivery',
       icon: <Truck className="w-6 h-6 text-sky-600" />,
-      image: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=600&auto=format&fit=crop',
+      image: 'https://picsum.photos/id/783/600/400',
       description: 'Your design is baked inside ultra-safe, clean kitchens and dispatched in insulated boxes, reaching your kitchen counter in pristine condition.',
       tag: 'Safe & Rapid',
       actionLabel: 'View Menu'
