@@ -1,0 +1,8 @@
+{
+  "name": "BAFFLE - Custom Waffles & Brownies",
+  "description": "Premium dessert brand specializing in customized waffles and brownies with home delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
