@@ -155,7 +155,7 @@ export default function CartDrawer({
                           const isCustom = !cartItem.item;
                           const name = isCustom ? `Custom Created ${cartItem.customDessert?.type === 'waffle' ? 'Waffle' : 'Brownie'}` : cartItem.item?.name;
                           const price = isCustom ? (cartItem.customDessert?.price || 0) : (cartItem.item?.price || 0);
-                          const image = isCustom ? (cartItem.customDessert?.type === 'waffle' ? 'https://picsum.photos/id/1080/300/300' : 'https://picsum.photos/id/431/300/300') : cartItem.item?.image;
+                          const image = isCustom ? (cartItem.customDessert?.type === 'waffle' ? 'https://images.unsplash.com/photo-1562376502-6f769499c886?auto=format&fit=crop&w=300&q=80' : 'https://images.unsplash.com/photo-1564355808539-22fda35bed7e?auto=format&fit=crop&w=300&q=80') : cartItem.item?.image;
 
                           return (
                             <div key={cartItem.cartId} className="pt-3 flex gap-3 group">
